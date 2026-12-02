@@ -1,0 +1,9 @@
+{
+  "name": "Smart Pharma Warehouse",
+  "short_name": "Warehouse",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f6f4",
+  "theme_color": "#123b35",
+  "lang": "th"
+}
